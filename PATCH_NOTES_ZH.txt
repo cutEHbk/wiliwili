@@ -1,0 +1,11 @@
+wiliwili 1.6.0 - community fixes
+
+Included upstream fixes:
+- DASH playback: pass alternate audio URLs as one audio-files list instead of repeating audio-file options.
+- Followed UP list: parse the Bilibili mid field as a string, then convert it to uint64_t when selecting a creator.
+
+These changes are based on upstream fixes:
+- xfangfang/wiliwili PR #733
+- xfangfang/wiliwili PR #710
+
+This source package has not yet been compiled or tested on Windows. See the GitHub Actions build result for the actual build status.
