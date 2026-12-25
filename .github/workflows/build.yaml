@@ -2,6 +2,8 @@ name: Build wiliwili
 
 on:
   push:
+    branches:
+      - fix/windows-dash-audio-up-list
   pull_request:
   workflow_dispatch:
     inputs:
@@ -147,6 +149,7 @@ jobs:
             mingw-w64-${{ matrix.env }}-ninja
             mingw-w64-${{ matrix.env }}-pkgconf
             mingw-w64-${{ matrix.env }}-cc
+            unzip
       - name: Checkout
         uses: actions/checkout@v6
         with:
