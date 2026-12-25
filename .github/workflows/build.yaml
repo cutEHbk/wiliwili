@@ -2,6 +2,8 @@ name: Build wiliwili
 
 on:
   push:
+    branches:
+      - fix/windows-dash-audio-up-list
   pull_request:
   workflow_dispatch:
     inputs:
